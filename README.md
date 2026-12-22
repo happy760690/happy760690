@@ -47,7 +47,6 @@
 
 #### 👯 Check out my recent followers
 
-- [kpopdev](https://github.com/kpopdev)
 - [gaqx](https://github.com/gaqx)
 - [dbunt1tled](https://github.com/dbunt1tled)
 - [kenan2016](https://github.com/kenan2016)
@@ -62,3 +61,4 @@
 - [standardgalactic](https://github.com/standardgalactic)
 - [Connor9994](https://github.com/Connor9994)
 - [nullptrException100](https://github.com/nullptrException100)
+- [idimetrix](https://github.com/idimetrix)
